@@ -1,0 +1,101 @@
+.forecast-list {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 28px;
+  animation: slideUp 0.5s ease 0.15s both;
+}
+
+.forecast-list__title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.forecast-list__items {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.2) transparent;
+}
+
+.forecast-list__items::-webkit-scrollbar {
+  height: 4px;
+}
+
+.forecast-list__items::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.forecast-list__items::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+
+.forecast-item {
+  flex: 0 0 auto;
+  min-width: 110px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 16px 14px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.forecast-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.forecast-item__day {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.forecast-item__date {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 8px;
+}
+
+.forecast-item__icon {
+  font-size: 2.2rem;
+  margin-bottom: 6px;
+}
+
+.forecast-item__desc {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 8px;
+}
+
+.forecast-item__temps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.forecast-item__high {
+  font-weight: 600;
+  color: #f5576c;
+  font-size: 1rem;
+}
+
+.forecast-item__separator {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.forecast-item__low {
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.95rem;
+}
